@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 45: Entendiendo la Política - Pasaporte Italiano</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.7;
+        }
+        .header-gradient {
+            background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #e5e7eb;
+            padding: 12px;
+            text-align: left;
+            vertical-align: middle;
+        }
+        th {
+            background-color: #008C45;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        .ipa {
+            font-family: monospace;
+            color: #3498db;
+            font-weight: bold;
+        }
+        .pronuncia-guia {
+            font-style: italic;
+            color: #666;
+            font-size: 0.85em;
+            display: block;
+        }
+        .audio-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2em;
+            color: #3498db;
+            transition: transform 0.2s;
+            padding: 2px;
+            display: inline-flex;
+            align-items: center;
+        }
+        .audio-btn:hover {
+            transform: scale(1.2);
+        }
+        .nota-gramatical, .bloco-cultural {
+            background: #fdfbeA;
+            border-left: 5px solid #008C45;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .nota-dica {
+            background: #fff0f1;
+            border-left: 5px solid #CD212A;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .gabarito-oculto {
+            background-color: #b21b22;
+            color: #b21b22;
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-weight: bold;
+            transition: all 0.3s;
+            cursor: pointer;
+            user-select: none;
+        }
+        .gabarito-oculto:hover {
+            background-color: #fff0f1;
+            color: #b21b22;
+        }
+        .gabarito-section {
+            background-color: #fff8e1;
+            border: 1px solid #ffecb3;
+            padding: 20px;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+        .traduccion-pequena {
+            font-size: 0.8em;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- BOTÓN VOLVER -->
+    <div class="max-w-6xl mx-auto mb-6">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-flex items-center text-[#3498db] font-semibold hover:underline">
+            ← Volver al Menú
+        </a>
+    </div>
+
+    <!-- TÍTULO PRINCIPAL -->
+    <header class="max-w-6xl mx-auto mb-10 text-center">
+        <div class="header-gradient p-1 rounded-lg shadow-lg">
+            <div class="bg-white p-6 rounded-md">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-800 uppercase tracking-tight">
+                    📘 Clase 45: Entendiendo la Política 🇮🇹<br>
+                    <span class="text-2xl text-gray-500 font-normal">(Capire la Politica)</span>
+                </h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto space-y-12">
+        
+        <!-- 1. INTRODUCCIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6">1. Introducción</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify">
+                <p><em>¡Ciao!</em> Bienvenido/a a la clase 45. Para comprender plenamente la Italia contemporánea, es esencial entender lo que se discute en su esfera pública. Hoy, nos sumergiremos en el mundo de la <strong>política y las noticias</strong>.</p>
+                <p>El foco será el <strong>lenguaje periodístico</strong> y la estructura gramatical más importante para reportar eventos: el <strong>discurso indirecto complejo</strong>, especialmente cuando el verbo introductorio está en pasado. Esta clase refinará tu habilidad para leer periódicos, entender noticieros y discutir eventos actuales con la precisión y sofisticación de un hablante de nivel C1. <em>Siete pronti a leggere i titoli di oggi? <span class="traduccion-pequena">(¿Estáis listos para leer los titulares de hoy?)</span></em></p>
+            </div>
+        </section>
+
+        <!-- 2. VOCABULARIO CLAVE -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">2. Vocabulario clave: Política y Periodismo</h2>
+            <div class="overflow-x-auto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La politica <button class="audio-btn" onclick="playAudio('La politica')">🔊</button></div></td>
+                            <td>La política<br><span class="ipa">/la poˈli.ti.ka/</span><br><span class="pronuncia-guia">(La po-LÍ-ti-ca)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Le elezioni <button class="audio-btn" onclick="playAudio('Le elezioni')">🔊</button></div></td>
+                            <td>Las elecciones<br><span class="ipa">/le e.letˈtsjo.ni/</span><br><span class="pronuncia-guia">(Le e-le-TSIÔ-ni)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il governo <button class="audio-btn" onclick="playAudio('Il governo')">🔊</button></div></td>
+                            <td>El gobierno<br><span class="ipa">/il ɡoˈvɛr.no/</span><br><span class="pronuncia-guia">(Il go-VÉR-no)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Votare <button class="audio-btn" onclick="playAudio('Votare')">🔊</button></div></td>
+                            <td>Votar<br><span class="ipa">/voˈta.re/</span><br><span class="pronuncia-guia">(Vo-TÁ-re)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il parlamento <button class="audio-btn" onclick="playAudio('Il parlamento')">🔊</button></div></td>
+                            <td>El parlamento<br><span class="ipa">/il par.laˈmen.to/</span><br><span class="pronuncia-guia">(Il par-la-MÊN-to)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il candidato <button class="audio-btn" onclick="playAudio('Il candidato')">🔊</button></div></td>
+                            <td>El candidato<br><span class="ipa">/il kan.diˈda.to/</span><br><span class="pronuncia-guia">(Il can-di-DÁ-to)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il presidente <button class="audio-btn" onclick="playAudio('Il presidente')">🔊</button></div></td>
+                            <td>El presidente<br><span class="ipa">/il pre.ziˈdɛn.te/</span><br><span class="pronuncia-guia">(Il pre-zi-DÊN-te)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La legge <button class="audio-btn" onclick="playAudio('La legge')">🔊</button></div></td>
+                            <td>La ley<br><span class="ipa">/la ˈled.dʒe/</span><br><span class="pronuncia-guia">(La LÉ-dje)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il ministro <button class="audio-btn" onclick="playAudio('Il ministro')">🔊</button></div></td>
+                            <td>El ministro<br><span class="ipa">/il miˈni.stro/</span><br><span class="pronuncia-guia">(Il mi-NÍS-tro)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il decreto <button class="audio-btn" onclick="playAudio('Il decreto')">🔊</button></div></td>
+                            <td>El decreto<br><span class="ipa">/il deˈkre.to/</span><br><span class="pronuncia-guia">(Il de-CRÊ-to)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il partito <button class="audio-btn" onclick="playAudio('Il partito')">🔊</button></div></td>
+                            <td>El partido<br><span class="ipa">/il parˈti.to/</span><br><span class="pronuncia-guia">(Il par-TÍ-to)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Approvare <button class="audio-btn" onclick="playAudio('Approvare')">🔊</button></div></td>
+                            <td>Aprobar<br><span class="ipa">/ap.proˈva.re/</span><br><span class="pronuncia-guia">(Ap-pro-VÁ-re)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La maggioranza <button class="audio-btn" onclick="playAudio('La maggioranza')">🔊</button></div></td>
+                            <td>La mayoría<br><span class="ipa">/la mad.dʒoˈran.tsa/</span><br><span class="pronuncia-guia">(La ma-djo-RÁN-tsa)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La crisi (di governo) <button class="audio-btn" onclick="playAudio('La crisi')">🔊</button></div></td>
+                            <td>La crisis (de gobierno)<br><span class="ipa">/la ˈkri.zi/</span><br><span class="pronuncia-guia">(La CRÍ-zi)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">L'opposizione <button class="audio-btn" onclick="playAudio('Lopposizione')">🔊</button></div></td>
+                            <td>La oposición<br><span class="ipa">/lop.po.zitˈtsjo.ne/</span><br><span class="pronuncia-guia">(Lop-po-zi-TSIÔ-ne)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il vertice <button class="audio-btn" onclick="playAudio('Il vertice')">🔊</button></div></td>
+                            <td>La cumbre / reunión<br><span class="ipa">/il ˈvɛr.ti.tʃe/</span><br><span class="pronuncia-guia">(Il VÉR-ti-tche)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il discorso <button class="audio-btn" onclick="playAudio('Il discorso')">🔊</button></div></td>
+                            <td>El discurso<br><span class="ipa">/il diˈskor.so/</span><br><span class="pronuncia-guia">(Il dis-CÓR-so)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Le dimissioni <button class="audio-btn" onclick="playAudio('Le dimissioni')">🔊</button></div></td>
+                            <td>La dimisión / renuncia<br><span class="ipa">/le di.misˈsjo.ni/</span><br><span class="pronuncia-guia">(Le di-mis-SIÔ-ni)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La dichiarazione <button class="audio-btn" onclick="playAudio('La dichiarazione')">🔊</button></div></td>
+                            <td>La declaración<br><span class="ipa">/la di.kja.ratˈtsjo.ne/</span><br><span class="pronuncia-guia">(La di-kia-ra-TSIÔ-ne)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">L'accordo <button class="audio-btn" onclick="playAudio('Laccordo')">🔊</button></div></td>
+                            <td>El acuerdo<br><span class="ipa">/lakˈkɔr.do/</span><br><span class="pronuncia-guia">(Lak-CÓR-do)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. GRAMÁTICA ESENCIAL -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">3. Gramática Esencial: La Concordanza dei Tempi</h2>
+            
+            <div class="nota-gramatical">
+                <h4 class="font-bold text-lg mb-4 text-[#005a2c]">💡 Il Discorso Indiretto Complesso</h4>
+                <p class="mb-4">En la clase 36, vimos el discurso indirecto con el verbo introductorio en presente. El verdadero desafío, típico del nivel C1, es la **concordanza dei tempi** (concordancia de los tiempos verbales) cuando el verbo introductorio está en **PASADO** (<em>ha detto che..., pensavo che..., ha spiegato che...</em>).</p>
+                <p class="mb-4 text-sm">La regla principal es que el tiempo verbal de la frase reportada debe "retroceder" en el tiempo en relación al tiempo original.</p>
+                
+                <div class="overflow-x-auto mb-6">
+                    <table class="text-sm">
+                        <thead><tr><th>Tiempo en Discurso Directo</th><th>Tiempo en Discurso Indirecto (con introductor en pasado)</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Presente Indicativo</strong></td><td><strong>Imperfetto</strong></td></tr>
+                            <tr><td><strong>Passato Prossimo</strong></td><td><strong>Trapassato Prossimo</strong></td></tr>
+                            <tr><td><strong>Futuro Semplice</strong></td><td><strong>Condizionale Composto</strong></td></tr>
+                            <tr><td><strong>Imperativo</strong></td><td><strong>di + Infinito</strong> (o Congiuntivo Imperfetto)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h5 class="font-bold mb-2">Ejemplos de Transformación</h5>
+                <div class="overflow-x-auto">
+                    <table class="text-sm">
+                        <thead><tr><th>Discurso Directo</th><th>Discurso Indirecto + Audio</th></tr></thead>
+                        <tbody>
+                            <tr><td>Marco: "<strong>Sono</strong> stanco."</td><td>Marco ha detto che <strong>era</strong> stanco. <button class="audio-btn" onclick="playAudio('Marco ha detto che era stanco.')">🔊</button></td></tr>
+                            <tr><td>Anna: "Ieri <strong>ho lavorato</strong> molto."</td><td>Anna ha spiegato che il giorno prima <strong>aveva lavorato</strong> molto. <button class="audio-btn" onclick="playAudio('Anna ha spiegato che il giorno prima aveva lavorato molto.')">🔊</button></td></tr>
+                            <tr><td>Luca: "Domani <strong>partirò</strong>."</td><td>Luca ha annunciato che il giorno dopo <strong>sarebbe partito</strong>. <button class="audio-btn" onclick="playAudio('Luca ha annunciato che il giorno dopo sarebbe partito.')">🔊</button></td></tr>
+                            <tr><td>Mamma: "<strong>Fa'</strong> i compiti!"</td><td>La mamma mi ha detto <strong>di fare</strong> i compiti. <button class="audio-btn" onclick="playAudio('La mamma mi ha detto di fare i compiti.')">🔊</button></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="text-sm mt-4 italic text-[#CD212A]">¡No olvides que las expresiones de tiempo y lugar (<em>ieri -> il giorno prima; domani -> il giorno dopo; qui -> lì</em>) también cambian!</p>
+            </div>
+        </section>
+
+        <!-- 4. FRASES ESENCIALES (3 COLUMNAS - 40 FRASES) -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">4. Frases Esenciales para el Día a Día</h2>
+            <div class="overflow-x-auto">
+                <table class="text-sm">
+                    <thead>
+                        <tr>
+                            <th>ITALIANO + ÁUDIO</th>
+                            <th>TRANSCRIÇÃO IPA + SIMPLIFICADA</th>
+                            <th>TRADUCCIÓN</th>
+                        </tr>
+                    </thead>
+                    <tbody id="phrases-container">
+                        <script>
+                            const aula45Phrases = [
+                                ["Hai letto il giornale di oggi?", "/ˈai ˈlɛt.to il dʒorˈna.le di ˈɔd.dʒi/", "(Ái LÉT-to il djor-NÁ-le di Ó-dji?)", "¿Has leído el periódico de hoy?"],
+                                ["Sì, ho letto che il governo ha approvato una nuova legge.", "/ˈsi ɔ ˈlɛt.to ke il ɡoˈvɛr.no a ap.proˈva.to ˈu.na ˈnwɔ.va ˈled.dʒe/", "(Sì, ó LÉT-to ke il go-VÉR-no á ap-pro-VÁ-to Ú-na NUÔ-va LÉ-dje)", "Sí, he leído que el gobierno ha aprobado una nueva ley."],
+                                ["Il Presidente ha dichiarato che la situazione era sotto controllo.", "/il pre.ziˈdɛn.te a di.kjaˈra.to ke la si.twatˈtsjo.ne ˈɛ.ra ˈsot.to konˈtrɔl.lo/", "(Il pre-zi-DÊN-te á di-kia-RÁ-to ke la si-tua-TSIÔ-ne É-ra SÓT-to con-TRÓL-lo)", "El Presidente ha declarado que la situación estaba bajo control."],
+                                ["Il ministro aveva promesso che avrebbe abbassato le tasse.", "/il miˈni.stro aˈve.va proˈmes.so ke aˈvrɛb.be ab.basˈsa.to le ˈtas.se/", "(Il mi-NÍS-tro a-VÊ-va pro-MÉS-so ke a-VRÉB-be ab-bas-SÁ-to le TÁS-se)", "El ministro había prometido que bajaría los impuestos."],
+                                ["L'opposizione ha affermato che il governo aveva fallito.", "/lop.po.zitˈtsjo.ne a af.ferˈma.to ke il ɡoˈvɛr.no aˈve.va falˈli.to/", "(Lop-po-zi-TSIÔ-ne á af-fer-MÁ-to ke il go-VÉR-no a-VÊ-va fal-LÍ-to)", "La oposición ha afirmado que el gobierno había fracasado."],
+                                ["Il testimone ha raccontato alla polizia quello che aveva visto.", "/il te.stiˈmɔ.ne a rak.konˈta.to ˈal.la po.litˈtsi.a ˈkwel.lo ke aˈve.va ˈvi.sto/", "(Il tes-ti-MÓ-ne á rak-con-TÁ-to ÁL-la po-li-TSÍ-a QUÉL-lo ke a-VÊ-va VÍS-to)", "El testigo contó a la policía lo que había visto."],
+                                ["Pensavo che le elezioni fossero a maggio, non a giugno.", "/penˈsa.vo ke le e.letˈtsjo.ni ˈfos.se.ro a ˈmad.dʒo non a ˈdʒuɲ.ɲo/", "(Pen-SÁ-vo ke le e-le-TSIÔ-ni FÓS-se-ro a MÁ-djo, non a DJÚ-nho)", "Pensaba que las elecciones eran en mayo, no en junio."],
+                                ["Il TG ha annunciato che ci sarebbe stato uno sciopero dei trasporti.", "/il tiˈdʒi a an.nunˈtʃa.to ke tʃi saˈrɛb.be ˈsta.to ˈu.no ˈʃɔ.pe.ro dei traˈspɔr.ti/", "(Il ti-DJÍ á an-nun-TCHÁ-to ke tchi sa-RÉB-be STÁ-to Ú-no SHÓ-pe-ro dei tras-PÓR-ti)", "El telediario anunció que habría una huelga de transportes."],
+                                ["Il candidato ha detto che, se avesse vinto, avrebbe cambiato tutto.", "/il kan.diˈda.to a ˈdet.to ke se aˈves.se ˈvin.to aˈvrɛb.be kamˈbja.to ˈtut.to/", "(Il can-di-DÁ-to á DÉT-to ke, se a-VÉS-se VÍN-to, a-VRÉB-be cam-BIÁ-to TÚT-to)", "El candidato dijo que, si hubiera ganado, habría cambiado todo."],
+                                ["Speravo che la situazione politica fosse più stabile.", "/speˈra.vo ke la si.twatˈtsjo.ne poˈli.ti.ka ˈfos.se ˈpju ˈsta.bi.le/", "(Spe-RÁ-vo ke la si-tua-TSIÔ-ne po-LÍ-ti-ca FÓS-se piú STÁ-bi-le)", "Esperaba que la situación política fuera más estable."],
+                                ["L'articolo spiegava che la crisi era iniziata mesi prima.", "/larˈti.ko.lo spjeˈɡa.va ke la ˈkri.zi ˈɛ.ra i.nitˈtsja.ta ˈme.zi ˈpri.ma/", "(Lar-TÍ-co-lo spie-GÁ-va ke la CRÍ-zi É-ra i-ni-TSIÁ-ta MÊ-zi PRÍ-ma)", "El artículo explicaba que la crisis había comenzado meses antes."],
+                                ["Mi ha chiesto cosa pensassi della nuova legge.", "/mi a ˈkjɛ.sto ˈkɔ.za penˈsas.si ˈdel.la ˈnwɔ.va ˈled.dʒe/", "(Mi á QUIÊS-to CÓ-za pen-SÁS-si DÉL-la NUÔ-va LÉ-dje)", "Me preguntó qué pensaba de la nueva ley."],
+                                ["Ho risposto che credevo fosse un errore.", "/ɔ riˈspo.sto ke kreˈde.vo ˈfos.se un erˈro.re/", "(Ó ris-PÔS-to ke cre-DÊ-vo FÓS-se un er-RÔ-re)", "Respondí que creía que era un error."],
+                                ["Nel suo discorso, il politico ha affermato che avrebbe mantenuto le sue promesse.", "/nel ˈsu.o diˈskor.so il poˈli.ti.ko a af.ferˈma.to ke aˈvrɛb.be man.teˈnu.to le ˈsu.e proˈmes.se/", "(Nel SÚ-o dis-CÓR-so, il po-LÍ-ti-co á af-fer-MÁ-to ke a-VRÉB-be man-te-NÚ-to le SÚ-e pro-MÉS-se)", "En su discurso, el político afirmó que mantendría sus promesas."],
+                                ["Tutti sapevano che non era vero.", "/ˈtut.ti saˈpe.va.no ke non ˈɛ.ra ˈve.ro/", "(TÚT-ti sa-PÊ-va-no ke non É-ra VÊ-ro)", "Todos sabían que no era verdad."],
+                                ["Il primo ministro ha annunciato le sue dimissioni.", "/il ˈpri.mo miˈni.stro a an.nunˈtʃa.to le ˈsu.e di.misˈsjo.ni/", "(Il PRÍ-mo mi-NÍS-tro á an-nun-TCHÁ-to le SÚ-e di-mis-SIÔ-ni)", "El primer ministro ha anunciado su dimisión."],
+                                ["Ha detto che lo aveva fatto per il bene del paese.", "/a ˈdet.to ke lo aˈve.va ˈfat.to per il ˈbɛ.ne del paˈe.ze/", "(Á DÉT-to ke lo a-VÊ-va FÁT-to per il BÉ-ne del pa-Ê-ze)", "Dijo que lo había hecho por el bien del país."],
+                                ["Ieri sera al telegiornale hanno parlato della crisi economica.", "/ˈjɛ.ri ˈse.ra al te.le.dʒorˈna.le ˈan.no parˈla.to ˈdel.la ˈkri.zi e.koˈnɔ.mi.ka/", "(IÉ-ri SÊ-ra al te-le-djor-NÁ-le ÁN-no par-LÁ-to DÉL-la CRÍ-zi e-co-NÓ-mi-ca)", "Ayer por la noche en el telediario hablaron de la crisis económica."],
+                                ["Hanno detto che la situazione sarebbe migliorata presto.", "/ˈan.no ˈdet.to ke la si.twatˈtsjo.ne saˈrɛb.be miʎ.ʎoˈra.ta ˈprɛ.sto/", "(ÁN-no DÉT-to ke la si-tua-TSIÔ-ne sa-RÉB-be mi-lho-RÁ-ta PRÉS-to)", "Dijeron que la situación mejoraría pronto."],
+                                ["Non ci credevo molto.", "/non tʃi kreˈde.vo ˈmol.to/", "(Non tchi cre-DÊ-vo MÓL-to)", "No me lo creía mucho."],
+                                ["Ho letto un articolo che sosteneva una tesi interessante.", "/ɔ ˈlɛt.to un arˈti.ko.lo ke so.steˈne.va ˈu.na ˈtɛ.zi in.te.resˈsan.te/", "(Ó LÉT-to un ar-TÍ-co-lo ke sos-te-NÊ-va Ú-na TÉ-zi in-te-res-SÁN-te)", "He leído un artículo que sostenía una tesis interesante."],
+                                ["L'autore affermava che la tecnologia aveva cambiato per sempre la politica.", "/lauˈto.re af.ferˈma.va ke la tek.no.loˈdʒi.a aˈve.va kamˈbja.to per ˈsɛm.pre la poˈli.ti.ka/", "(Lau-TÔ-re af-fer-MÁ-va ke la tec-no-lo-DJÍ-a a-VÊ-va cam-BIÁ-to per SÊM-pre la po-LÍ-ti-ca)", "El autor afirmaba que la tecnología había cambiado para siempre la política."],
+                                ["Ieri sera c'è stato un vertice tra i leader europei.", "/ˈjɛ.ri ˈse.ra tʃɛ ˈsta.to um ˈvɛr.ti.tʃe tra i ˈli.der eu.roˈpɛ.i/", "(IÉ-ri SÊ-ra tché STÁ-to um VÉR-ti-tche tra i lí-der eu-ro-PÉ-i)", "Ayer por la noche hubo una cumbre entre los líderes europeos."],
+                                ["Hanno discusso della situazione economica che preoccupava tutti.", "/ˈan.no diˈskus.so ˈdel.la si.twatˈtsjo.ne e.koˈnɔ.mi.ka ke pre.ok.kuˈpa.va ˈtut.ti/", "(ÁN-no dis-CÚS-so DÉL-la si-tua-TSIÔ-ne e-co-NÓ-mi-ca ke pre-ok-ku-PÁ-va TÚT-ti)", "Discutieron la situación económica que preocupaba a todos."],
+                                ["Il giornalista mi ha chiesto cosa pensassi dell'accordo.", "/il dʒor.naˈli.sta mi a ˈkjɛ.sto ˈkɔ.za penˈsas.si del.lakˈkɔr.do/", "(Il djor-na-LÍS-ta mi á QUIÊS-to CÓ-za pen-SÁS-si del-lak-CÓR-do)", "El periodista me preguntó qué pensaba del acuerdo."],
+                                ["Ho risposto che mi sembrava un buon compromesso.", "/ɔ riˈspo.sto ke mi semˈbra.va um bwɔn kom.proˈmes.so/", "(Ó ris-PÔS-to ke mi sem-BRÁ-va um buón com-pro-MÉS-so)", "Respondí que me parecía un buen compromiso."],
+                                ["Il sindaco ha negato di aver ricevuto tangenti.", "/il ˈsin.da.ko a neˈɡa.to di aˈver ri.tʃeˈvu.to tanˈdʒɛn.ti/", "(Il SÍN-da-co á ne-GÁ-to di a-VÉR ri-tche-VÚ-to tan-DJÊN-ti)", "El alcalde negó haber recibido sobornos."],
+                                ["Ha detto che non sapeva niente.", "/a ˈdet.to ke non saˈpe.va ˈnjɛn.te/", "(Á DÉT-to ke non sa-PÊ-va NIÊN-te)", "Dijo que no sabía nada."],
+                                ["L'avvocato ha spiegato che il suo cliente era innocente.", "/lav.voˈka.to a spjeˈɡa.to ke il ˈsu.o kliˈɛn.te ˈɛ.ra in.noˈtʃɛn.te/", "(Lav-vo-CÁ-to á spie-GÁ-to ke il SÚ-o cli-ÊN-te É-ra in-no-TCHÊN-te)", "El abogado explicó que su cliente era inocente."],
+                                ["Il giudice ha chiesto al testimone se avesse visto l'incidente.", "/il ˈdʒu.di.tʃe a ˈkjɛ.sto al te.stiˈmɔ.ne se aˈves.se ˈvi.sto lin.tʃiˈdɛn.te/", "(Il DJÚ-di-tche á QUIÊS-to al tes-ti-MÓ-ne se a-VÉS-se VÍS-to lin-tchi-DÊN-te)", "El juez preguntó al testigo si había visto el accidente."],
+                                ["Il testimone ha risposto che non aveva visto nulla.", "/il te.stiˈmɔ.ne a riˈspo.sto ke non aˈve.va ˈvi.sto ˈnul.la/", "(Il tes-ti-MÓ-ne á ris-PÔS-to ke non a-VÊ-va VÍS-to NÚL-la)", "El testigo respondió que no había visto nada."],
+                                ["Il partito di maggioranza ha dichiarato che avrebbe continuato a governare.", "/il parˈti.to di mad.dʒoˈran.tsa a di.kjaˈra.to ke aˈvrɛb.be kon.tiˈnwa.to a ɡo.verˈna.re/", "(Il par-TÍ-to di ma-djo-RÁN-tsa á di-kia-RÁ-to ke a-VRÉB-be con-ti-NUÁ-to a go-ver-NÁ-re)", "El partido de la mayoría declaró que continuaría gobernando."],
+                                ["L'opposizione ha subito risposto che non era d'accordo.", "/lop.po.zitˈtsjo.ne a ˈsu.bi.to riˈspo.sto ke non ˈɛ.ra dakˈkɔr.do/", "(Lop-po-zi-TSIÔ-ne á SÚ-bi-to ris-PÔS-to ke non É-ra dak-CÓR-do)", "La oposición respondió inmediatamente que no estaba de acuerdo."],
+                                ["Ci ha chiesto se avessimo bisogno di qualcosa.", "/tʃi a ˈkjɛ.sto se aˈves.si.mo biˈzoɲ.ɲo di kwalˈkɔ.za/", "(Tchi á QUIÊS-to se a-VÉS-si-mo bi-ZÔ-nho di qual-CÓ-za)", "Nos preguntó si necesitábamos algo."],
+                                ["Le ho detto che andava tutto bene.", "/le ɔ ˈdet.to ke anˈda.va ˈtut.to ˈbɛ.ne/", "(Le ó DÉT-to ke an-DÁ-va TÚT-to BÉ-ne)", "Le dije que todo iba bien."],
+                                ["Ha giurato che non sapeva nulla del furto.", "/a dʒuˈra.to ke non saˈpe.va ˈnul.la del ˈfur.to/", "(Á dju-RÁ-to ke non sa-PÊ-va NÚL-la del FÚR-to)", "Juró que no sabía nada del robo."],
+                                ["Mi ha chiesto se volessi andare con lui.", "/mi a ˈkjɛ.sto se voˈles.si anˈda.re kon ˈlu.i/", "(Mi á QUIÊS-to se vo-LÉS-si an-DÁ-re con LÚ-i)", "Me preguntó si quería ir con él."],
+                                ["Ho risposto che non potevo.", "/ɔ riˈspo.sto ke nom poˈte.vo/", "(Ó ris-PÔS-to ke nom po-TÊ-vo)", "Respondí que no podía."],
+                                ["L'allenatore ha detto che la squadra avrebbe vinto.", "/lal.le.naˈto.re a ˈdet.to ke la ˈskwa.dra aˈvrɛb.be ˈvin.to/", "(Lal-le-na-TÔ-re á DÉT-to ke la SKUÁ-dra a-VRÉB-be VÍN-to)", "El entrenador dijo que el equipo ganaría."],
+                                ["I tifosi speravano che dicesse la verità.", "/i tiˈfo.zi speˈra.va.no ke diˈtʃes.se la ve.riˈta/", "(I ti-FÔ-zi spe-RÁ-va-no ke di-TCHÊ-se la ve-ri-TÁ)", "Los aficionados esperaban que dijera la verdad."]
+                            ];
+
+                            const phraseTbody = document.getElementById('phrases-container');
+                            aula45Phrases.forEach((p, i) => {
+                                const row = document.createElement('tr');
+                                row.innerHTML = `
+                                    <td class="font-medium">
+                                        <div class="flex items-center gap-2">
+                                            <span>${i+1}. ${p[0]}</span>
+                                            <button class="audio-btn" onclick="playAudio('${p[0]}')">🔊</button>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <span class="ipa">${p[1]}</span>
+                                        <span class="pronuncia-guia">${p[2]}</span>
+                                    </td>
+                                    <td class="text-gray-600 text-sm">${p[3]}</td>
+                                `;
+                                phraseTbody.appendChild(row);
+                            });
+                        </script>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. TEXTO PARA ANÁLISIS -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">5. Texto para Análisis: La Crisi di Governo</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify text-sm">
+                <p><strong>Lectura en Italiano:</strong></p>
+                <p class="bg-gray-50 p-4 rounded-lg italic border-l-4 border-[#008C45]">
+                    Ieri sera, durante un'intervista al telegiornale, il leader dell'opposizione ha attaccato duramente il governo. Ha dichiarato che il Primo Ministro aveva mentito agli italiani e che non aveva mantenuto le promesse fatte durante la campagna elettorale. Ha aggiunto che, se il governo non si fosse dimesso, il suo partito avrebbe presentato una mozione di sfiducia. Stamattina, un portavoce del governo ha risposto. Ha affermato che le accuse erano false e che l'opposizione voleva solo creare instabilità. Ha spiegato che il governo stava lavorando per risolvere i problemi del paese e ha assicurato che le riforme promesse sarebbero state approvate entro la fine dell'anno.
+                </p>
+                <div class="mt-6">
+                    <p class="font-bold">Pregunta: ¿Qué dijo el líder de la oposición sobre el Primer Ministro?</p>
+                    <ol class="list-[upper-alpha] list-inside mt-2 space-y-1">
+                        <li>Que colaboraría con él por el bien del país.</li>
+                        <li>Que el Primer Ministro había mentido y no había mantenido las promesas.</li>
+                        <li>Que las reformas del gobierno habían sido aprobadas demasiado rápido.</li>
+                    </ol>
+                    <p class="mt-4"><strong>Respuesta:</strong> <span class="gabarito-oculto">Respuesta correcta: B</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. EJERCICIOS DE FIJACIÓN -->
+        <section class="bg-[#f4f9ff] p-6 md:p-8 rounded-xl border border-[#d1e3ff]">
+            <h2 class="text-2xl font-bold text-[#005a2c] mb-6 flex items-center uppercase">📝 6. Ejercicios de Fijación</h2>
+            <div class="text-sm mb-4 font-semibold text-gray-700">Transforma las frases del discurso directo al indirecto, usando un verbo introductorio en pasado (ej: Luca ha detto che...).</div>
+            <ol class="space-y-6">
+                <li>1. Marco: "Sono felice." -> <span class="gabarito-oculto">Marco ha detto che era felice.</span></li>
+                <li>2. Anna: "Ieri ho comprato un vestito nuovo." -> <span class="gabarito-oculto">Anna ha detto che il giorno prima aveva comprato un vestito nuovo.</span></li>
+                <li>3. Loro: "Domani andremo al mare." -> <span class="gabarito-oculto">Loro hanno detto che il giorno dopo sarebbero andati al mare.</span></li>
+                <li>4. Paolo: "Non voglio venire alla festa." -> <span class="gabarito-oculto">Paolo ha detto che non voleva venire alla festa.</span></li>
+                <li>5. Tu a me: "Ho già finito i compiti." -> <span class="gabarito-oculto">Tu mi hai detto che avevi già finito i compiti.</span></li>
+                <li>6. Mamma: "Compra il latte!" -> <span class="gabarito-oculto">La mamma mi ha detto di comprare il latte.</span></li>
+                <li>7. Laura: "Verrò sicuramente." -> <span class="gabarito-oculto">Laura ha detto che sarebbe venuta sicuramente.</span></li>
+                <li>8. Io: "Non ho capito la lezione." -> <span class="gabarito-oculto">Ho detto che non avevo capito la lezione.</span></li>
+                <li>9. I bambini: "Siamo stanchi." -> <span class="gabarito-oculto">I bambini hanno detto che erano stanchi.</span></li>
+                <li>10. Giorgio mi ha chiesto: "Hai visto il mio libro?" -> <span class="gabarito-oculto">Giorgio mi ha chiesto se avevo visto il suo libro.</span></li>
+            </ol>
+        </section>
+
+        <!-- 7. SISTEMA DE AUDIO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">7. Sistema de Audio y Práctica</h2>
+            <p class="text-gray-700">Utiliza los botones de audio 🔊 en cada sección para escuchar la pronunciación nativa. Recuerda que la repetición activa es fundamental. <em>¡Ascolta e ripeti! <span class="traduccion-pequena">(¡Escucha y repite!)</span></em></p>
+        </section>
+
+        <!-- 8. PRONUNCIACIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">8. Pronunciación: La `E` aperta vs. chiusa</h2>
+            <div class="nota-dica">
+                <p>En la clase 4, vimos la diferencia entre los sonidos de `e` abierta y cerrada. Esta distinción es crucial en muchas palabras del vocabulario político y periodístico.</p>
+                <ul class="space-y-3 mt-4 text-sm">
+                    <li><strong>`E` Aperta (/ɛ/ - como en "café"):</strong> A menudo se encuentra en sílabas tónicas abiertas.
+                        <ul class="list-disc list-inside ml-4 mt-1">
+                            <li>Ej: l<strong>e</strong>gge (LÉ-dje), pr<strong>e</strong>sidente (pre-zi-DÊN-te), probl<strong>e</strong>ma (pro-BLÉ-ma).</li>
+                        </ul>
+                    </li>
+                    <li><strong>`E` Chiusa (/e/ - como en "bebé"):</strong> También en sílabas tónicas, pero con sonido más cerrado.
+                        <ul class="list-disc list-inside ml-4 mt-1">
+                            <li>Ej: m<strong>e</strong>se (MÊ-ze), v<strong>e</strong>rd<strong>e</strong> (VÉR-de), perch<strong>é</strong> (per-KÉ).</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p class="mt-4 text-sm font-semibold">No hay una regla fija, y la pronunciación puede variar regionalmente, pero escuchar atentamente los telediarios (<em>telegiornali</em>) es un excelente ejercicio para entrenar el oído a la pronunciación estándar.</p>
+            </div>
+        </section>
+
+        <!-- 9. EXPRESIONES CULTURALES -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">9. Expresiones Culturales: Il Quirinale e Palazzo Chigi</h2>
+            <div class="bloco-cultural text-justify text-sm">
+                <p>En el lenguaje periodístico italiano, los nombres de los palacios históricos se usan a menudo como metonimia para referirse a las instituciones que albergan. Dos de los más importantes son: <strong>Il Quirinale</strong>, que es la residencia oficial del Presidente de la República, y <strong>Palazzo Chigi</strong>, que es la sede del Gobierno y la residencia oficial del Presidente del Consejo de Ministros (el Primer Ministro). Por lo tanto, si lees en un periódico "una decisione del Quirinale", significa una decisión del Presidente. Si lees "un vertice a Palazzo Chigi", significa una reunión del gobierno liderada por el primer ministro. Conocer estos nombres es esencial para entender las noticias políticas.</p>
+            </div>
+        </section>
+
+        <!-- 10. RESUMEN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">10. Resumen de la Clase 📑</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700 text-sm">
+                <li>El <strong>Discorso Indiretto</strong> con verbo introductorio en pasado exige la <strong>concordanza dei tempi</strong>.</li>
+                <li><strong>Presente</strong> se convierte en <strong>Imperfetto</strong> (<em>dice che è -> ha detto che era</em>).</li>
+                <li><strong>Passato Prossimo</strong> se convierte en <strong>Trapassato Prossimo</strong> (<em>dice che ha fatto -> ha detto che aveva fatto</em>).</li>
+                <li><strong>Futuro</strong> se convierte en <strong>Condizionale Composto</strong> (<em>dice che farà -> ha detto che avrebbe fatto</em>).</li>
+                <li>Recuerda también cambiar los pronombres y las expresiones de tiempo y lugar.</li>
+            </ul>
+        </section>
+
+        <!-- 11. DESAFÍO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100 text-center">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase tracking-wider">11. Desafío de la Clase 🚀</h2>
+            <p class="text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
+                Imagina que ayer hablaste con un amigo sobre sus planes. Hoy, le vas a contar a otra persona lo que él dijo. Transforma estas tres frases del discurso directo al indirecto, comenzando con "Ieri Marco mi ha detto che...".<br>
+                1. "Oggi sono molto occupato."<br>
+                2. "Ho già comprato i biglietti per il concerto."<br>
+                3. "Domani ti chiamerò sicuramente."
+            </p>
+            <div class="text-[#CD212A] font-bold text-3xl mb-2">¡In bocca al lupo!</div>
+        </section>
+
+        <!-- GABARITO FINAL -->
+        <section class="bg-gray-800 text-white p-8 rounded-xl shadow-lg border-t-4 border-[#3498db]">
+            <h2 class="text-xl font-bold text-[#3498db] mb-4 uppercase tracking-widest text-center md:text-left">Solucionario / Gabarito</h2>
+            <div class="gabarito-section text-gray-800 p-4 rounded-md">
+                <h4 class="font-bold mb-2">Sección 5: Texto para Análisis</h4>
+                <p class="mb-4">Respuesta correcta: <strong>B</strong> (Que el Primer Ministro había mentido y no había mantenido las promesas.)</p>
+                <h4 class="font-bold mb-2">Sección 6: Ejercicios de Fijación</h4>
+                <ol class="list-decimal list-inside space-y-1">
+                    <li>Marco ha detto che era felice.</li>
+                    <li>Anna ha detto che il giorno prima aveva comprato un vestito nuovo.</li>
+                    <li>Loro hanno detto che il giorno dopo sarebbero andati al mare.</li>
+                    <li>Paolo ha detto che non voleva venire alla festa.</li>
+                    <li>Tu mi hai detto che avevi già finito i compiti.</li>
+                    <li>La mamma mi ha detto di comprare il latte.</li>
+                    <li>Laura ha detto che sarebbe venuta sicuramente.</li>
+                    <li>Ho detto che non avevo capito la lezione.</li>
+                    <li>I bambini hanno detto che erano stanchi.</li>
+                    <li>Giorgio mi ha chiesto se avevo visto il suo libro.</li>
+                </ol>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="max-w-6xl mx-auto mt-12 mb-10 text-center text-sm text-gray-500">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-block bg-[#3498db] text-white px-10 py-4 rounded-full font-bold shadow-lg hover:bg-[#2980b9] transition-all transform hover:-translate-y-1 mb-4">
+            Volver al Menú Principal
+        </a>
+        <p>© 2024 Pasaporte Italiano - Clase 45</p>
+    </footer>
+
+    <!-- SCRIPT DE AUDIO -->
+    <script>
+        let voices = [];
+        function loadVoices() {
+            voices = speechSynthesis.getVoices();
+        }
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        loadVoices();
+
+        function playAudio(text) {
+            speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT';
+            utterance.rate = 0.85;
+
+            const voice =
+                voices.find(v => v.lang === 'it-IT' && !v.localService && /Google|Premium|Enhanced|Siri/i.test(v.name)) ||
+                voices.find(v => v.lang === 'it-IT') ||
+                voices.find(v => v.lang.startsWith('it'));
+
+            if (voice) utterance.voice = voice;
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
